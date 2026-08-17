@@ -1,27 +1,20 @@
 Copyright © 2026 Taha Shahed <tahashahed88@gmail.com>
 All Rights Reserved.
 
-This repository and its contents (including but not limited to source code,
-documentation, configuration, and design) are proprietary and confidential.
+InboxOS is proprietary software. This repository is made publicly visible on
+GitHub solely for portfolio review, technical evaluation, and educational
+reference. Public visibility does not grant any license or right to the
+code, documentation, or other contents of this repository.
 
-No license, right, or permission is granted to any person to copy, modify,
-merge, publish, distribute, sublicense, sell, or create derivative works from
-this software, in whole or in part, for any purpose, commercial or
-non-commercial, without the prior written permission of the copyright holder.
+No one other than the copyright holder may reuse, copy, reproduce, modify,
+adapt, package, host, or build upon any part of this repository, in any
+form, for any purpose. This restriction applies equally to personal,
+academic, and commercial contexts.
 
-Public visibility of this repository on GitHub is for portfolio, evaluation,
-and educational review purposes only. It does not constitute, and must not be
-interpreted as, a grant of any license under copyright, patent, trademark, or
-any other intellectual property right.
+Any use beyond viewing the repository as published requires prior written
+authorization from the copyright holder. To request authorization, contact:
+tahashahed88@gmail.com
 
-Permission to use, copy, modify, or redistribute any part of this software
-may be granted separately and explicitly in writing by the copyright holder.
-To request permission, contact: tahashahed88@gmail.com
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
-WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF,
-OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This software is made available without any warranty of any kind, whether
+express or implied. The copyright holder is not liable for any damages or
+other liability arising from its use.
