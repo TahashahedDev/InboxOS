@@ -1,9 +1,13 @@
 # InboxOS
 
-**Unified Gmail and Microsoft Outlook inbox with local AI.** InboxOS syncs both providers into one interface, automatically classifies every email, and runs AI features locally via [Ollama](https://ollama.com) — no external API keys, no data leaving your machine.
+**Unified Gmail and Microsoft Outlook inbox with local AI.** InboxOS syncs both providers into one interface, automatically classifies every email, and runs its AI features locally via [Ollama](https://ollama.com) — no external AI API keys, and email content never leaves your own infrastructure for AI processing. (Gmail/Outlook API calls themselves are, necessarily, external — see [PRIVACY.md](PRIVACY.md).)
 
 [![CI](https://github.com/TahashahedDev/InboxOS/actions/workflows/ci.yml/badge.svg)](https://github.com/TahashahedDev/InboxOS/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
+
+**Copyright © 2026 Taha Shahed. All rights reserved.** This repository is publicly visible for portfolio, evaluation, and educational review — see [License & Usage](#license--usage) below.
+
+**Docs:** [Setup](SETUP.md) · [Architecture](ARCHITECTURE.md) · [Engineering Guide](docs/ENGINEERING_GUIDE.md) · [API Reference](API.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Security](.github/SECURITY.md) · [Changelog](CHANGELOG.md)
 
 ---
 
@@ -342,6 +346,10 @@ Short version: fork → `npm run setup` → branch → change → `npm run check
 
 ---
 
-## License
+## License & Usage
 
-[MIT](LICENSE)
+**Copyright © 2026 Taha Shahed. All rights reserved.**
+
+InboxOS is proprietary software. This repository is publicly visible on GitHub for **portfolio, evaluation, and educational review purposes only**. No license is granted to copy, modify, redistribute, sublicense, publish, sell, or create derivative works from this source code without prior written permission from Taha Shahed (tahashahed88@gmail.com).
+
+See [LICENSE](LICENSE) for the full notice, [TERMS.md](TERMS.md) for usage terms, and [PRIVACY.md](PRIVACY.md) for how the application handles data.

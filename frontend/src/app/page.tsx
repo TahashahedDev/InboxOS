@@ -13,7 +13,7 @@ const FEATURES = [
   "Unified Inbox",
   "Fast Search",
   "AI Ready",
-  "Open Source",
+  "Privacy-First",
   "Responsive",
 ];
 
@@ -140,15 +140,15 @@ export default function LandingPage() {
       <footer className="border-t border-zinc-900 px-6 py-5">
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-zinc-600">
           <a
-            href="https://github.com/tahashahed/InboxOS"
+            href="https://github.com/TahashahedDev/InboxOS"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-zinc-400"
           >
             GitHub
           </a>
-          <span>MIT License</span>
-          <span>© {new Date().getFullYear()} InboxOS</span>
+          <span>All Rights Reserved</span>
+          <span>© {new Date().getFullYear()} Taha Shahed</span>
         </div>
       </footer>
     </div>
