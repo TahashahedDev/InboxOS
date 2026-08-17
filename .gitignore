@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.local.example
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets — belt and suspenders
+token.json
+token.pickle
+credentials.json
+service_account.json
+*.pem
+*.key
+
+# Node
+node_modules/
+.next/
+.turbo/
+frontend/.env.local
+!frontend/.env.local.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+docker-compose.override.yml

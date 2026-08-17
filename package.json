@@ -1,0 +1,18 @@
+{
+  "name": "inboxos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "dev": "bash scripts/start-dev.sh",
+    "stop": "bash scripts/stop-dev.sh",
+    "restart": "bash scripts/restart-dev.sh",
+    "clean": "bash scripts/clean.sh",
+    "check": "bash scripts/check.sh",
+    "health": "bash scripts/health-check.sh",
+    "build": "cd frontend && npm run build",
+    "lint": "cd frontend && npm run lint && cd ../backend && python -m ruff check app/",
+    "test": "cd backend && python -m pytest",
+    "type-check": "cd frontend && npx tsc --noEmit"
+  }
+}
