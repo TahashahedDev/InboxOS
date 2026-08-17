@@ -42,6 +42,7 @@ service_account.json
 node_modules/
 .next/
 .turbo/
+*.tsbuildinfo
 frontend/.env.local
 !frontend/.env.local.example
 
