@@ -121,8 +121,11 @@ def create_app() -> FastAPI:
             "or `GET /api/v1/auth/outlook`."
         ),
         version="1.0.0",
-        contact={"name": "InboxOS", "url": "https://github.com/tahashahed/InboxOS"},
-        license_info={"name": "MIT"},
+        contact={"name": "InboxOS", "url": "https://github.com/TahashahedDev/InboxOS"},
+        license_info={
+            "name": "Proprietary",
+            "url": "https://github.com/TahashahedDev/InboxOS/blob/main/LICENSE",
+        },
         docs_url="/docs" if settings.DEBUG else None,
         redoc_url=None,
         lifespan=lifespan,
