@@ -8,6 +8,11 @@ updates:
     labels:
       - "dependencies"
       - "python"
+    groups:
+      backend-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "npm"
     directory: "/frontend"
@@ -17,6 +22,11 @@ updates:
     labels:
       - "dependencies"
       - "javascript"
+    groups:
+      frontend-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "github-actions"
     directory: "/"
